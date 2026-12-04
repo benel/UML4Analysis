@@ -1,1 +1,32 @@
-<mxlibrary>[]</mxlibrary>
+<mxlibrary>[
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1;fontSize=13;glass=0;multiple=0;\" value=\"Flux1\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"120\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 120,
+    "h": 60,
+    "aspect": "fixed"
+  },
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" edge=\"1\" parent=\"1\" style=\"endArrow=open;dashed=1;html=1;rounded=1;strokeColor=#8A7766;strokeWidth=1.25;fontSize=11;fontColor=#66574A;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;entryX=0;entryY=0.5;entryDx=0;entryDy=0;followTerminals=0;flowAnimation=1;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;\" value=\"\"&gt;&lt;mxGeometry height=\"50\" relative=\"1\" width=\"50\" as=\"geometry\"&gt;&lt;mxPoint x=\"0.5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"40.5\" y=\"70\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 40,
+    "h": 70,
+    "aspect": "fixed"
+  },
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=default;strokeWidth=1;arcSize=50;fontSize=13;fillColor=#f8cecc;\" value=\"Action1\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"120\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 120,
+    "h": 60,
+    "aspect": "fixed"
+  },
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=25;verticalAlign=top;align=center;points=[[0,0,0,0,0],[0.5,0,0,-12.5,0],[1,0,0,-25,0],[1,0,0,-12.5,12.5],[1,0,0,0,25],[1,0.5,0,0,12.5],[1,1,0,0,0],[0.5,1,0,0,0],[0,1,0,0,0],[0,0.5,0,0,0],[0.5,0,0,0,0],[0.566667,0.4,0,0,0],[0.533333,0.483333,0,0,0]];\" value=\"Commentaire\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"120\" y=\"40\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" style=\"endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;\" target=\"2\" value=\"\"&gt;&lt;mxGeometry height=\"50\" relative=\"1\" width=\"50\" as=\"geometry\"&gt;&lt;mxPoint x=\"102.5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"-34\" y=\"153\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 120,
+    "h": 100,
+    "aspect": "fixed"
+  },
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"swimlane;whiteSpace=wrap;fillColor=#FAF6F0;strokeColor=#DCD1C1;fontColor=#2B2520;strokeWidth=1;fontSize=13;\" value=\"Acteur1\" vertex=\"1\"&gt;&lt;mxGeometry height=\"570\" width=\"280\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" parent=\"1\" style=\"swimlane;whiteSpace=wrap;fillColor=#FAF6F0;strokeColor=#DCD1C1;fontColor=#2B2520;strokeWidth=1;fontSize=13;\" value=\"Acteur2\" vertex=\"1\"&gt;&lt;mxGeometry height=\"570\" width=\"280\" x=\"280\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 560,
+    "h": 570,
+    "aspect": "fixed"
+  }
+]</mxlibrary>
