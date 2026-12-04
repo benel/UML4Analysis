@@ -11,104 +11,104 @@
     "w": 60,
     "h": 60,
     "aspect": "fixed",
-    "title": "Flux d'objet(direction)"
+    "title": "Flux d'objet(direction) – Diagramme de flux"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=default;strokeWidth=1;arcSize=50;fontSize=13;fillColor=#f8cecc;\" value=\"Action1\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"120\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 120,
     "h": 60,
     "aspect": "fixed",
-    "title": "Action"
+    "title": "Action – Diagramme de flux / Diagramme de tâches"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=25;verticalAlign=top;align=center;points=[[0,0,0,0,0],[0.5,0,0,-12.5,0],[1,0,0,-25,0],[1,0,0,-12.5,12.5],[1,0,0,0,25],[1,0.5,0,0,12.5],[1,1,0,0,0],[0.5,1,0,0,0],[0,1,0,0,0],[0,0.5,0,0,0],[0.5,0,0,0,0],[0.566667,0.4,0,0,0],[0.533333,0.483333,0,0,0]];\" value=\"Commentaire\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"120\" y=\"40\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" style=\"endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;\" target=\"2\" value=\"\"&gt;&lt;mxGeometry height=\"50\" relative=\"1\" width=\"50\" as=\"geometry\"&gt;&lt;mxPoint x=\"102.5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"-34\" y=\"153\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 120,
     "h": 100,
     "aspect": "fixed",
-    "title": "Commentaire"
+    "title": "Commentaire – Tous les diagrammes"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"swimlane;whiteSpace=wrap;fillColor=#FAF6F0;strokeColor=#DCD1C1;fontColor=#2B2520;strokeWidth=1;fontSize=13;\" value=\"Acteur1\" vertex=\"1\"&gt;&lt;mxGeometry height=\"570\" width=\"280\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" parent=\"1\" style=\"swimlane;whiteSpace=wrap;fillColor=#FAF6F0;strokeColor=#DCD1C1;fontColor=#2B2520;strokeWidth=1;fontSize=13;\" value=\"Acteur2\" vertex=\"1\"&gt;&lt;mxGeometry height=\"570\" width=\"280\" x=\"280\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 560,
     "h": 570,
     "aspect": "fixed",
-    "title": "Partition"
+    "title": "Partition – Diagramme de flux / Diagramme de tâches"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#9DB8F2;fontColor=#1B1F24;strokeWidth=1;fontSize=13;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"30\" width=\"30\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" source=\"2\" style=\"html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#8A94A6;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;fontColor=#5A626E;strokeWidth=1.25;\" value=\"\"&gt;&lt;mxGeometry relative=\"1\" as=\"geometry\"&gt;&lt;mxPoint x=\"15\" y=\"120\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 30.000000000000068,
     "h": 119.99999999999994,
     "aspect": "fixed",
-    "title": "Début"
+    "title": "Début – Diagramme de tâches"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1;fontSize=13;\" value=\"Action\" vertex=\"1\"&gt;&lt;mxGeometry height=\"40\" width=\"120\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" source=\"2\" style=\"html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#8A94A6;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;fontColor=#5A626E;strokeWidth=1.25;\" value=\"\"&gt;&lt;mxGeometry relative=\"1\" as=\"geometry\"&gt;&lt;mxPoint x=\"60\" y=\"120\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 119.99999999999994,
     "h": 119.99999999999994,
     "aspect": "fixed",
-    "title": "Action et séquence"
+    "title": "Action et séquence – Diagramme de tâches"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"rhombus;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1;fontSize=13;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"40\" width=\"80\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" source=\"2\" style=\"edgeStyle=orthogonalEdgeStyle;html=1;align=left;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#8A94A6;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;fontColor=#5A626E;strokeWidth=1.25;\" value=\"[cas1]\"&gt;&lt;mxGeometry relative=\"1\" x=\"-1\" as=\"geometry\"&gt;&lt;mxPoint x=\"180\" y=\"20\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=\"4\" edge=\"1\" parent=\"1\" source=\"2\" style=\"edgeStyle=orthogonalEdgeStyle;html=1;align=left;verticalAlign=top;endArrow=open;endSize=8;strokeColor=#8A94A6;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;fontColor=#5A626E;strokeWidth=1.25;\" value=\"[cas2]\"&gt;&lt;mxGeometry relative=\"1\" x=\"-1\" y=\"10\" as=\"geometry\"&gt;&lt;mxPoint as=\"offset\"/&gt;&lt;mxPoint x=\"40\" y=\"120\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 179.99999999999991,
     "h": 119.99999999999994,
     "aspect": "fixed",
-    "title": "Choix et séquence"
+    "title": "Choix et séquence – Diagramme de tâches"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"shape=line;html=1;strokeWidth=12;strokeColor=#000000;fillColor=#EEF4FF;fontColor=#1B1F24;fontSize=13;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"10\" width=\"200\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" source=\"2\" style=\"edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#8A94A6;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;fontColor=#5A626E;strokeWidth=1.25;\" value=\"\"&gt;&lt;mxGeometry relative=\"1\" as=\"geometry\"&gt;&lt;mxPoint x=\"100\" y=\"120\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 200.00000000000003,
     "h": 119.99999999999994,
     "aspect": "fixed",
-    "title": "Synchronisation et séquence"
+    "title": "Synchronisation et séquence  – Diagramme de tâches"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;fontColor=#1B1F24;strokeWidth=2;fontSize=13;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"30\" width=\"30\" x=\"-2.2737367544323206e-13\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 30,
     "h": 30,
     "aspect": "fixed",
-    "title": "Fin"
+    "title": "Fin  – Diagramme de tâches"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"rounded=1;whiteSpace=wrap;html=1;arcSize=24;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=13;verticalAlign=top;fontColor=#333333;dashed=1;\" value=\"Action composite\" vertex=\"1\"&gt;&lt;mxGeometry height=\"200\" width=\"260\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 260,
     "h": 200.00000000000003,
     "aspect": "fixed",
-    "title": "Action composite"
+    "title": "Action composite  – Diagramme de tâches"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"html=1;whiteSpace=wrap;strokeColor=#d6b656;strokeWidth=1;fontSize=13;fillColor=#fff2cc;fontStyle=2\" value=\"Classe abstraite\" vertex=\"1\"&gt;&lt;mxGeometry height=\"50\" width=\"110\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 110,
     "h": 50,
     "aspect": "fixed",
-    "title": "Classe abstraite"
+    "title": "Classe abstraite – Diagramme de classes"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"html=1;whiteSpace=wrap;strokeColor=#d6b656;strokeWidth=1;fontSize=13;fillColor=#fff2cc;\" value=\"Classe\" vertex=\"1\"&gt;&lt;mxGeometry height=\"50\" width=\"110\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 110,
     "h": 50,
     "aspect": "fixed",
-    "title": "Classe"
+    "title": "Classe  – Diagramme de classes"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" edge=\"1\" parent=\"1\" style=\"endArrow=block;endSize=16;endFill=0;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;\" value=\"différence spécifique\"&gt;&lt;mxGeometry relative=\"1\" width=\"160\" x=\"0.0894\" y=\"-2\" as=\"geometry\"&gt;&lt;mxPoint as=\"offset\"/&gt;&lt;mxPoint y=\"123\" as=\"sourcePoint\"/&gt;&lt;mxPoint as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 1,
     "h": 123,
     "aspect": "fixed",
-    "title": "Spécialisation"
+    "title": "Spécialisation – Diagramme de classes"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" edge=\"1\" parent=\"1\" style=\"endArrow=none;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;align=left;verticalAlign=bottom;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;endFill=0;\" value=\"\"&gt;&lt;mxGeometry relative=\"1\" x=\"-0.8833\" y=\"3\" as=\"geometry\"&gt;&lt;mxPoint as=\"sourcePoint\"/&gt;&lt;mxPoint y=\"120\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 1,
     "h": 120,
     "aspect": "fixed",
-    "title": "Composition (association ou lien)"
+    "title": "Composition (association ou lien)  – Diagramme de classes / Diagramme d'objets"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"html=1;whiteSpace=wrap;strokeColor=#d6b656;strokeWidth=1;fontSize=13;fillColor=#fff2cc;\" value=\"&amp;lt;u&amp;gt;objet:Classe&amp;lt;/u&amp;gt;\" vertex=\"1\"&gt;&lt;mxGeometry height=\"50\" width=\"110\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 110,
     "h": 50,
     "aspect": "fixed",
-    "title": "Objet"
+    "title": "Objet  – Diagramme d'objets"
   }
 ]</mxlibrary>
