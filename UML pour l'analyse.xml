@@ -21,18 +21,18 @@
     "title": "Action – Diagramme de flux / Diagramme de tâches"
   },
   {
-    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=25;verticalAlign=top;align=center;points=[[0,0,0,0,0],[0.5,0,0,-12.5,0],[1,0,0,-25,0],[1,0,0,-12.5,12.5],[1,0,0,0,25],[1,0.5,0,0,12.5],[1,1,0,0,0],[0.5,1,0,0,0],[0,1,0,0,0],[0,0.5,0,0,0],[0.5,0,0,0,0],[0.566667,0.4,0,0,0],[0.533333,0.483333,0,0,0]];\" value=\"Commentaire\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"120\" y=\"40\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" style=\"endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;\" target=\"2\" value=\"\"&gt;&lt;mxGeometry height=\"50\" relative=\"1\" width=\"50\" as=\"geometry\"&gt;&lt;mxPoint x=\"102.5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"-34\" y=\"153\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
-    "w": 120,
-    "h": 100,
-    "aspect": "fixed",
-    "title": "Commentaire – Tous les diagrammes"
-  },
-  {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"swimlane;whiteSpace=wrap;fillColor=#FAF6F0;strokeColor=#DCD1C1;fontColor=#2B2520;strokeWidth=1;fontSize=13;\" value=\"Acteur1\" vertex=\"1\"&gt;&lt;mxGeometry height=\"570\" width=\"280\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" parent=\"1\" style=\"swimlane;whiteSpace=wrap;fillColor=#FAF6F0;strokeColor=#DCD1C1;fontColor=#2B2520;strokeWidth=1;fontSize=13;\" value=\"Acteur2\" vertex=\"1\"&gt;&lt;mxGeometry height=\"570\" width=\"280\" x=\"280\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 560,
     "h": 570,
     "aspect": "fixed",
     "title": "Partition – Diagramme de flux / Diagramme de tâches"
+  },
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=25;verticalAlign=top;align=center;points=[[0,0,0,0,0],[0.5,0,0,-12.5,0],[1,0,0,-25,0],[1,0,0,-12.5,12.5],[1,0,0,0,25],[1,0.5,0,0,12.5],[1,1,0,0,0],[0.5,1,0,0,0],[0,1,0,0,0],[0,0.5,0,0,0],[0.5,0,0,0,0],[0.566667,0.4,0,0,0],[0.533333,0.483333,0,0,0]];\" value=\"Commentaire\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"120\" y=\"40\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" style=\"endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;\" target=\"2\" value=\"\"&gt;&lt;mxGeometry height=\"50\" relative=\"1\" width=\"50\" as=\"geometry\"&gt;&lt;mxPoint x=\"102.5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"-34\" y=\"153\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 120,
+    "h": 100,
+    "aspect": "fixed",
+    "title": "Commentaire – Tous les diagrammes"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#9DB8F2;fontColor=#1B1F24;strokeWidth=1;fontSize=13;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"30\" width=\"30\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" edge=\"1\" parent=\"1\" source=\"2\" style=\"html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#8A94A6;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=1;fontColor=#5A626E;strokeWidth=1.25;\" value=\"\"&gt;&lt;mxGeometry relative=\"1\" as=\"geometry\"&gt;&lt;mxPoint x=\"15\" y=\"120\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
